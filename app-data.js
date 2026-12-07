@@ -1,0 +1,29 @@
+/* Baki App v13 — 3-workout Chest/Shoulders/Biceps, Back/Triceps, Legs/Abs plan. */
+const INITIAL_LIBRARY = {
+  day1: [
+    {id:'a-bench', name:'Flat Barbell Bench Press', muscle:'chest', secondary:'Front deltoids · Triceps', sets:3, reps:'10', tip:'Plant both feet firmly and draw your shoulder blades back. Lower the bar with control to a comfortable chest position. Press upward without bouncing. Use a spotter or safety bars.'},
+    {id:'a-incline', name:'Incline Dumbbell Press', muscle:'chest', secondary:'Upper-chest emphasis · Front deltoids · Triceps', sets:3, reps:'10', tip:'Set the bench at a moderate incline. Lower the dumbbells steadily while keeping your wrists stacked over your elbows. Press up without bouncing.'},
+    {id:'a-dips', name:'Assisted Dips (Machine)', muscle:'chest', secondary:'Triceps · Front shoulders', sets:3, reps:'10', tip:'Kneel on the assisted machine platform and grip the bars. Lean slightly forward for more chest emphasis. Lower within a comfortable shoulder range. Higher assistance weight makes the exercise easier.'},
+    {id:'a-fly', name:'Chest Fly (Machine)', muscle:'chest', secondary:'Front deltoids', sets:3, reps:'10', tip:'Use a pec-deck or chest-fly machine, not a standard Smith machine. Keep a small bend in your elbows. Bring the handles together under control and slowly return.'},
+    {id:'a-press', name:'Seated Dumbbell Shoulder Press (70°)', muscle:'anteriorDelts', secondary:'Side deltoids · Triceps', sets:3, reps:'10', tip:'Set the backrest to around 70 degrees. Keep your feet planted and spine supported. Press the dumbbells overhead smoothly; lower to a comfortable range.'},
+    {id:'a-lateral', name:'Dumbbell Lateral Raises', muscle:'lateralDelts', secondary:'Supraspinatus assists', sets:3, reps:'10', tip:'Keep a slight elbow bend. Raise the dumbbells outward toward shoulder height without shrugging. Lower slowly and avoid swinging.'},
+    {id:'a-curl', name:'Alternating Biceps Curls', muscle:'biceps', secondary:'Brachialis · Forearms', sets:3, reps:'10', tip:'Keep your upper arms by your sides. Curl one dumbbell at a time while keeping your torso still. Control the lowering phase. Aim for 10 reps on each arm.'},
+    {id:'a-hammer', name:'Hammer Curls', muscle:'biceps', secondary:'Brachialis · Brachioradialis', sets:3, reps:'10', tip:'Keep your palms facing inward and elbows near the torso. Raise the weights without swinging and lower with control.'}
+  ],
+  day2: [
+    {id:'p-lat', name:'Lat Pulldown', muscle:'lats', secondary:'Biceps · Teres major', sets:3, reps:'10', tip:'Sit tall and keep your rib cage stacked. Pull the bar toward the upper chest by driving the elbows down. Return slowly; avoid pulling behind your neck.'},
+    {id:'p-row', name:'Seated Cable Row', muscle:'midback', secondary:'Rhomboids · Trapezius · Lats · Biceps', sets:3, reps:'10', tip:'Keep your torso steady. Pull the handle toward your lower ribs while bringing the shoulder blades gently together. Extend the arms slowly on the return.'},
+    {id:'p-wide-row', name:'Wide-Grip Row (Smith Machine)', muscle:'midback', secondary:'Rhomboids · Rear deltoids · Biceps', sets:3, reps:'10', tip:'With a wide grip, hinge at your hips while keeping your back stable. Row the Smith bar toward your upper abdomen and lower under control. Use a weight that allows a comfortable hip hinge.'},
+    {id:'p-rear', name:'Reverse Pec Deck', muscle:'rearDelts', secondary:'Rhomboids · Middle trapezius', sets:3, reps:'10', tip:'Support your chest on the machine pad. Open your arms to the sides at shoulder height without shrugging. Return slowly.'},
+    {id:'p-pushdown', name:'Rope Triceps Pushdown', muscle:'triceps', secondary:'All three triceps heads', sets:3, reps:'10', tip:'Keep your elbows next to your sides. Press the rope downward by straightening the elbows. Separate the rope slightly at the bottom and return slowly.'},
+    {id:'p-overhead', name:'Overhead Triceps Extension', muscle:'triceps', secondary:'Triceps long head emphasis', sets:3, reps:'10', tip:'Keep your upper arms relatively still and your ribs down. Extend your elbows without arching your back, then lower the weight with control.'}
+  ],
+  day3: [
+    {id:'a-squat', name:'Goblet Squat', muscle:'quadriceps', secondary:'Glutes · Core', sets:3, reps:'10', tip:'Hold a dumbbell at your chest with your heels planted. Sit between your hips and knees as far as you can control. Stand up through your feet.'},
+    {id:'p-rdl', name:'Romanian Deadlift', muscle:'hamstrings', secondary:'Glutes · Spinal erectors', sets:3, reps:'10', tip:'Keep your knees softly bent. Push your hips backward while keeping the weight close to your thighs and shins. Stop before your lower back rounds, then stand tall.'},
+    {id:'p-lying-curl', name:'Lying Leg Curl (Machine)', muscle:'hamstrings', secondary:'Knee flexors', sets:3, reps:'10', tip:'Use a dedicated lying leg-curl machine, not a standard Smith machine. Align your knees with the machine hinge. Curl the ankle pad toward your glutes, then return slowly.'},
+    {id:'l-calf', name:'Standing Calf Raises', muscle:'calves', secondary:'Gastrocnemius · Soleus', sets:3, reps:'10', tip:'Stand tall, hold a rail or machine for balance, and keep knees mostly straight. Rise onto your toes without bouncing. Pause briefly, then lower your heels slowly.'},
+    {id:'a-decline-crunch', name:'Decline Bench Crunch', muscle:'abdominals', secondary:'Obliques help stabilise', sets:3, reps:'10', tip:'Secure your feet on the decline bench. Bring your ribs toward your pelvis by curling your upper body. Avoid pulling on your neck and lower with control.'},
+    {id:'a-leg-raise', name:'Leg Raises (Machine)', muscle:'abdominals', secondary:'Hip flexors', sets:3, reps:'10', tip:'Use a captain’s-chair or dedicated leg-raise station. Raise your knees or legs without swinging. Add a gentle pelvic curl for abdominal emphasis and lower slowly.'}
+  ]
+};
